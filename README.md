@@ -125,6 +125,17 @@ ride-matcher--smithal0712.replit.app
 | 2x emissions | 50% less emissions |
 
 ---
+## 📲 How to Install on Phone
+
+1. Open link in Chrome browser
+2. Click 3 dots at top right
+3. Click "Add to Home Screen"
+4. Allow notifications when asked
+5. App icon appears on home screen!
+
+Works like a real app — 
+No Play Store needed!
+Completely FREE!
 
 ## 👤 Built By
 
